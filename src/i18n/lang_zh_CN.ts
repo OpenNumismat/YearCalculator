@@ -64,7 +64,7 @@
     </message>
     <message>
         <source>Japanese</source>
-        <translation>日本几年</translation>
+        <translation>日本纪年</translation>
     </message>
 </context>
 </TS>
