@@ -1,0 +1,70 @@
+<?xml version="1.0" ?><!DOCTYPE TS><TS version="2.1" language="zh_CN">
+<context>
+    <name>BackButton</name>
+    <message>
+        <source>Backspace</source>
+        <translation>退格</translation>
+    </message>
+</context>
+<context>
+    <name>ClearButton</name>
+    <message>
+        <source>Clear</source>
+        <translation>清除</translation>
+    </message>
+</context>
+<context>
+    <name>ConvertButton</name>
+    <message>
+        <source>Convert</source>
+        <translation>转换</translation>
+    </message>
+</context>
+<context>
+    <name>YearCalculatorDialog</name>
+    <message>
+        <source>Year calculator</source>
+        <translation>年份计算器</translation>
+    </message>
+    <message>
+        <source>Hebrew</source>
+        <translation>希伯来历</translation>
+    </message>
+    <message>
+        <source>Units</source>
+        <translation>单位</translation>
+    </message>
+    <message>
+        <source>Islamic</source>
+        <translation>伊斯兰历</translation>
+    </message>
+    <message>
+        <source>Year</source>
+        <translation>年</translation>
+    </message>
+    <message>
+        <source>Roman</source>
+        <translation>罗马历</translation>
+    </message>
+    <message>
+        <source>Nepal</source>
+        <translation>尼泊尔历</translation>
+    </message>
+    <message>
+        <source>Thai</source>
+        <translation>泰国历</translation>
+    </message>
+    <message>
+        <source>Burmese</source>
+        <translation>缅甸历</translation>
+    </message>
+    <message>
+        <source>Iranian</source>
+        <translation>伊朗历</translation>
+    </message>
+    <message>
+        <source>Japanese</source>
+        <translation>日本纪年</translation>
+    </message>
+</context>
+</TS>
